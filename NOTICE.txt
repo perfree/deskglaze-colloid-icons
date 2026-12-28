@@ -1,0 +1,21 @@
+图标来自下面几个项目，许可证均为 GPL-3.0（全文见 LICENSE.txt）：
+
+Colloid icon theme  https://github.com/vinceliuice/Colloid-icon-theme
+  版本 ceac6608ecd0e40025cbc2ebbd32bf0e0f4ebc6a
+Fluent icon theme  https://github.com/vinceliuice/Fluent-icon-theme
+  版本 c8a244f571ef8fb47812bdc9dbce76546cedce69
+Papirus icon theme  https://github.com/PapirusDevelopmentTeam/papirus-icon-theme
+  版本 e37bfc3183379430e26bf46769c7e8cd715a8c10
+
+来自 Fluent 的 11 个：i-bcompare, i-cherrystudio, i-gnome-software, i-io.github.msojocs.bilibili, i-redisinsight, i-siyuan, i-sqlitebrowser, i-sqlitestudio, i-sunlogin_client, i-tabby, i-windsurf
+来自 Papirus 的 29 个：i-acroread, i-adobeaftereffect, i-adobeanimate, i-adobeaudition, i-adobebridge, i-adobedreamweaver, i-adobeillustrator, i-adobeindesign, i-adobelightroom, i-adobemediaencoder, i-adobephotoshop, i-adobepremierepro, i-adobexd, i-audacity, i-dataspell, i-distributor-logo-ubuntu, i-epic-games, i-hyper, i-keepass, i-moonlight, i-mpv, i-ms-onedrive, i-navicat, i-openvpn, i-podman-desktop, i-standard-notes, i-tux, i-xbox, i-youdao-dict
+其余 366 个都来自 Colloid。
+
+改动：从 SVG 渲染成 256 像素 PNG 并改了文件名。除了下面这些，图案没有改：
+- 缩小后放在 Colloid 的底板上：i-acroread, i-audacity, i-bcompare, i-distributor-logo-ubuntu, i-epic-games, i-gnome-software, i-keepass, i-moonlight, i-mpv, i-ms-onedrive, i-navicat, i-openvpn, i-podman-desktop, i-sqlitebrowser, i-sqlitestudio, i-tux, i-xbox
+- 裁成 Colloid 的圆角底板形状：i-adobeaftereffect, i-adobeanimate, i-adobeaudition, i-adobebridge, i-adobedreamweaver, i-adobeillustrator, i-adobeindesign, i-adobelightroom, i-adobemediaencoder, i-adobephotoshop, i-adobepremierepro, i-adobexd, i-cherrystudio, i-dataspell, i-io.github.msojocs.bilibili, i-redisinsight, i-siyuan, i-standard-notes, i-sunlogin_client, i-tabby, i-windsurf, i-youdao-dict
+
+图标的 SVG 源文件在上面各项目的对应版本里，对照表和生成脚本在本仓库的 tools/：
+https://github.com/perfree/deskglaze-colloid-icons
+
+各应用的名称和标志归各自的权利人所有。
